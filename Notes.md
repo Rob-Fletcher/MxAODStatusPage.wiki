@@ -6,14 +6,14 @@ The pyAMI client has python bindings. The documentation can be found [here](http
 The relevant thing for this seems to be pyAMI.atlas.api.get_dataset_prov(client, dataset).
 
 This can be used by doing: 
+```python
+import pyAMI.client
+import pyAMI.atlas.api as AtlasAPI
 
-    import pyAMI.client
-    import pyAMI.atlas.api as AtlasAPI
+client = pyAMI.client.Client('atlas')
 
-    client = pyAMI.client.Client('atlas')
-
-    AtlasAPI.init()
-    #This should return a dictionary containing the provenance.
-    AtlasAPI.get_dataset_prov(client, dataset)
-
+AtlasAPI.init()
+#This should return a dictionary containing the provenance.
+AtlasAPI.get_dataset_prov(client, dataset)
+```
 Need to look at the output of this to make sure it contains what we need (number of events in the file).
